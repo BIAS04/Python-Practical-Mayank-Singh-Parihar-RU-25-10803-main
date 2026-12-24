@@ -8,8 +8,8 @@
 
 ## 👨‍🎓 Student Details
 
-- **Name:** Mayank Rajbhar
-- **Roll Number:** [Enter Your Roll Number]
+- **Name:** Mayank Singh Parihar
+- **Roll Number:** [Ru-25-10805]
 - **Subject:** Python Programming
 
 ---
